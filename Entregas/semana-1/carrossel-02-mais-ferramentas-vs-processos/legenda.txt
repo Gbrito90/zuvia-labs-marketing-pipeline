@@ -1,0 +1,9 @@
+Antes de contratar mais uma ferramenta, pare e mapeie o processo.
+
+A maioria das operações não trava por falta de tecnologia — trava por falta de clareza sobre onde o processo começa, quem participa e onde os erros acontecem.
+
+Automação boa não é "colocar um app a mais". É redesenhar o processo para que ele funcione melhor — e só depois escolher a ferramenta certa.
+
+Envie esse post para quem está pensando em automatizar sem ter mapeado nada ainda.
+
+Comente "diagnóstico" que te explicamos como mapeamos um processo do zero.
