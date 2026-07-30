@@ -1,0 +1,7 @@
+# Configuração local do Claude Code (específica da máquina, não é deliverable)
+.claude/
+
+# Lixo de sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
